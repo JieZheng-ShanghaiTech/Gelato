@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "Please cite the AAAI-27 paper when referring to Gelato and record the software version used."
+type: software
+title: "Gelato"
+authors:
+  - name: "Gelato Contributors"
+version: "0.1.0-research-preview.1"
+date-released: "2026-07-28"
+repository-code: "https://github.com/davidwushi1145/Gelato"
+license: MIT
+keywords:
+  - oncology
+  - decision support
+  - longitudinal evidence
+  - jurisdiction-aware
+  - research software
+preferred-citation:
+  type: conference-paper
+  title: "Gelato: A Broad-to-Local Agent for Jurisdiction-Aware Longitudinal Oncology Decision Support"
+  authors:
+    - given-names: "Siyu"
+      family-names: "Tao"
+      affiliation: "ShanghaiTech University"
+    - given-names: "Yuanxian"
+      family-names: "Li"
+      affiliation: "ShanghaiTech University"
+    - given-names: "Ruoyin"
+      family-names: "Zhang"
+      affiliation: "ShanghaiTech University"
+    - given-names: "Peng"
+      family-names: "Chen"
+      affiliation: "ShanghaiTech University"
+    - given-names: "Jie"
+      family-names: "Zheng"
+      affiliation: "ShanghaiTech University"
+  conference:
+    name: "Forty-First AAAI Conference on Artificial Intelligence (AAAI-27)"
+    city: "Montréal"
+    country: "CA"
+  collection-title: "Proceedings of the Forty-First AAAI Conference on Artificial Intelligence"
+  year: 2027
+  status: in-press
+  notes: "Accepted to the Main Technical Track."
